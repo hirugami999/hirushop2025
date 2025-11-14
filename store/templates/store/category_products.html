@@ -1,0 +1,91 @@
+{% extends 'store/base.html' %}
+{% load static %}
+
+{% block title %}{{ category.name }} — Hiru Shop{% endblock %}
+
+{% block content %}
+
+<style>
+    h2 {
+        text-align: center;
+        margin-top: 30px;
+        color: #333;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 25px;
+        padding: 40px;
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+
+    .product-card img {
+        max-width: 100%;
+        height: 200px;
+        object-fit: contain;
+        margin-bottom: 10px;
+    }
+
+    .price {
+        font-weight: 600;
+        color: #007b00;
+    }
+
+    .back-link {
+        display: block;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .back-link a {
+        color: #007bff;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .back-link a:hover {
+        text-decoration: underline;
+    }
+</style>
+
+<h2>Категория: {{ category.name }}</h2>
+
+<div class="product-grid">
+    {% for product in products %}
+        <div class="product-card">
+            <a href="{% url 'product_detail' product.id %}" style="text-decoration:none; color:inherit;">
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" alt="{{ product.name }}">
+                {% else %}
+                    <img src="https://via.placeholder.com/200" alt="Нет изображения">
+                {% endif %}
+                <h3>{{ product.name }}</h3>
+                <p class="price">{{ product.price }} ₸</p>
+            </a>
+        </div>
+    {% empty %}
+        <p style="text-align:center; font-weight:600;">В этой категории пока нет товаров 😔</p>
+    {% endfor %}
+</div>
+
+<div class="back-link">
+    <a href="/">← Назад</a>
+</div>
+
+{% endblock %}

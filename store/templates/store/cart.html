@@ -1,0 +1,49 @@
+{% extends 'store/base.html' %}
+{% load static %}
+
+{% block title %}Cart — Hiru Shop{% endblock %}
+
+{% block content %}
+<div style="max-width: 1000px; margin: 40px auto; padding: 20px;">
+    <h2 style="text-align:center; font-weight:700; margin-bottom:30px;">🛒 Your Cart</h2>
+
+    {% if cart_items %}
+        <div style="display:flex; flex-direction:column; gap:20px; animation:fadeIn 0.5s ease;">
+            {% for item in cart_items %}
+                <div style="display:flex; align-items:center; justify-content:space-between; background:white; border-radius:12px; padding:15px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+                    <div style="display:flex; align-items:center; gap:15px;">
+                        {% if item.product.image %}
+                            <img src="{{ item.product.image.url }}" alt="{{ item.product.name }}" style="width:80px; height:80px; object-fit:contain;">
+                        {% endif %}
+                        <div>
+                            <h3 style="margin:0;">{{ item.product.name }}</h3>
+                            <p style="color:gray;">{{ item.product.price }} ₸ × {{ item.quantity }}</p>
+                        </div>
+                    </div>
+                    <div style="text-align:right;">
+                        <p style="font-weight:600;">{{ item.subtotal }} ₸</p>
+                        <a href="{% url 'remove_from_cart' item.product.id %}" style="color:#ff3b3b; text-decoration:none; font-weight:600;">✖ Удалить</a>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+
+        <div style="margin-top:30px; text-align:right;">
+            <h3>Total: <span style="color:#000000;">{{ total }} ₸</span></h3>
+            <button style="padding:12px 25px; background:#000000; color:white; border:none; border-radius:8px; cursor:pointer;">
+                Buy now
+            </button>
+        </div>
+    {% else %}
+        <p style="text-align:center; color:rgb(0, 0, 0); font-size:18px;">
+Cart is empty 😔</p>
+    {% endif %}
+</div>
+
+<style>
+@keyframes fadeIn {
+    from { opacity:0; transform:translateY(10px); }
+    to { opacity:1; transform:translateY(0); }
+}
+</style>
+{% endblock %}

@@ -1,0 +1,25 @@
+# Django / Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# Environments
+venv/
+env/
+.idea/
+.vscode/
+
+# Static / media
+staticfiles/
+media/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Python cache
+*.egg-info/
