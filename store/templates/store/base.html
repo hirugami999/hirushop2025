@@ -6,6 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Hiru Shop{% endblock %}</title>
+    <link rel="icon" type="image/png" href="{% static 'store/favicon.png' %}">
+
 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
 
@@ -14,8 +16,10 @@
             font-family: 'Montserrat', sans-serif;
             margin: 0;
             padding: 0;
-            background: #1b1b1b;
+            background: linear-gradient(180deg, #000000, #0b0b0b, #111111);
+            background-attachment: fixed;
         }
+
 
         header {
             background: #000;
@@ -43,13 +47,16 @@
         }
 
         .search-box input {
-            width: 100%;
-            padding: 10px 15px;
-            border-radius: 8px;
-            border: 1px solid #ccc;
-            outline: none;
-            transition: 0.3s;
+        width: 1200px; /* было 450px+ — уменьшили */
+        max-width: 100%;
+        padding: 10px 14px;
+        border-radius: 8px;
+        border: none;
+        background: rgba(255,255,255,0.08);
+        color: white;
+        font-size: 14px;
         }
+
         .search-box input:focus {
             border-color: #007bff;
             box-shadow: 0 0 5px rgba(0,123,255,0.4);
@@ -98,6 +105,9 @@
     </style>
 </head>
 
+
+
+
 <body>
 
 <header>
@@ -128,10 +138,55 @@
 
     <!-- КОРЗИНА -->
     <a href="{% url 'cart_view' %}" class="cart-button">
-        🛒 Cart ({{ cart_count|default:0 }})
+        🛒 Cart ({{ cart_items_count|default:0 }})
     </a>
 
+    <!-- PROFILE -->
+<a href="{% url 'profile' %}" 
+   style="
+        margin-left:15px;
+        width:38px;
+        height:38px;
+        border-radius:50%;
+        background:white;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        text-decoration:none;
+   ">
+    <img src="{% static 'store/profile.png' %}" 
+         style="width:20px;">
+</a>
+
+
+
+
+
+
+
 </header>
+
+
+<div style="
+    width:100%;
+    background:#111;
+    padding:10px 0;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    font-size:14px;
+    border-bottom:1px solid #222;
+">
+    <a href="{% url 'about' %}" style="color:#ccc; text-decoration:none;">О нас</a>
+    <a href="{% url 'cooperation' %}" style="color:#ccc; text-decoration:none;">Сотрудничество</a>
+    <a href="{% url 'support' %}" style="color:#ccc; text-decoration:none;">Техподдержка</a>
+    <a href="{% url 'selection_help' %}" style="color:#ccc; text-decoration:none;">Помощь с подбором</a>
+    <a href="{% url 'delivery_payment' %}" style="color:#ccc; text-decoration:none;">Доставка и оплата</a>
+</div>
+
+
+
+
 
 <main>
     {% block content %}{% endblock %}
@@ -139,3 +194,64 @@
 
 </body>
 </html>
+
+<footer style="background:#1b1b1b; color:white; padding:60px 0; margin-top:60px; position:relative; overflow:hidden;">
+
+    <div style="position:absolute; inset:0; background:url('https://i.pinimg.com/736x/b0/9a/65/b09a65970c87d7c70971f6c60f531ca9.jpg') repeat; opacity:0.15;"></div>
+
+    <div style="position:relative; z-index:2; max-width:1200px; margin:0 auto; padding:0 40px; display:flex; justify-content:space-between; flex-wrap:wrap;">
+
+        <!-- Логотип + соцсети -->
+<div style="flex:1; min-width:250px; margin-bottom:25px;"> 
+    <img src="{% static 'store/logo.png' %}" alt="Logo" style="height:55px; margin-bottom:20px;">
+
+    <div style="display:flex; gap:12px; margin-top:10px;">
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@hirugamiKun" target="_blank"
+           style="background:#2a2a2a; width:40px; height:40px; border-radius:50%;
+                  display:flex; align-items:center; justify-content:center;">
+            <img src="https://img.icons8.com/ios-glyphs/30/ffffff/youtube.png" style="width:22px;">
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@hirugami04?_r=1&_t=ZM-91XKfXUlVvw" target="_blank"
+           style="background:#2a2a2a; width:40px; height:40px; border-radius:50%;
+                  display:flex; align-items:center; justify-content:center;">
+            <img src="https://img.icons8.com/ios-glyphs/30/ffffff/tiktok.png" style="width:22px;">
+        </a>
+
+        <!-- VK -->
+        <a href="https://vk.com" target="_blank"
+           style="background:#2a2a2a; width:40px; height:40px; border-radius:50%;
+                  display:flex; align-items:center; justify-content:center;">
+            <img src="https://img.icons8.com/ios-glyphs/30/ffffff/vk-com.png" style="width:22px;">
+        </a>
+
+        <!-- Telegram -->
+        <a href="https://t.me/h1rugami" target="_blank"
+           style="background:#2a2a2a; width:40px; height:40px; border-radius:50%;
+                  display:flex; align-items:center; justify-content:center;">
+            <img src="https://img.icons8.com/ios-glyphs/30/ffffff/telegram-app.png" style="width:22px;">
+        </a>
+
+    </div>
+</div>
+
+        <!-- О магазине -->
+        <div style="flex:1; min-width:200px; margin-bottom:25px;">
+            <h3 style="margin-bottom:12px; font-size:18px; font-weight:700;">О магазине</h3>
+            <a href="{% url 'offer' %}" style="display:block; margin:5px 0; color:#9bb2d6; text-decoration:none;">Публичная оферта</a>
+            <a href="{% url 'privacy' %}" style="display:block; margin:5px 0; color:#9bb2d6; text-decoration:none;">Политика конфиденциальности</a>
+        </div>
+
+        <!-- Покупателям -->
+        <div style="flex:1; min-width:200px; margin-bottom:25px;">
+            <h3 style="margin-bottom:12px; font-size:18px; font-weight:700;">Покупателям</h3>
+            <a href="{% url 'refunds' %}" style="display:block; margin:5px 0; color:#9bb2d6; text-decoration:none;">Политика возвратов</a>
+        </div>
+    </div>
+
+    <hr style="border-color:#333; margin:30px auto; max-width:1200px; opacity:0.3; position:relative; z-index:2;">
+
+</footer>

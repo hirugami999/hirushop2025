@@ -1,0 +1,135 @@
+{% extends 'store/base.html' %}
+{% load static %}
+
+{% block title %}Помощь с подбором — Hiru Shop{% endblock %}
+
+{% block content %}
+
+<!-- Хлебные крошки -->
+<div style="color:#888; font-size:14px; margin:20px 40px;">
+    <a href="/" style="color:#888; text-decoration:none;">Главная</a> / Помощь с подбором
+</div>
+
+<!-- Главный баннер -->
+<div style="
+    background: linear-gradient(135deg, #0d47a1 0%, #1976d2 100%);
+    margin: 0 40px;
+    padding: 50px;
+    border-radius: 20px;
+    color: white;
+">
+    <h1 style="font-size:42px; font-weight:800;">Поможем подобрать технику за 5 минут</h1>
+    <p style="opacity:0.9; font-size:18px;">
+        Напиши нам, и мы подберём лучшее решение под бюджет, игры или задачи.
+    </p>
+
+    <div style="margin-top:20px; display:flex; gap:10px; flex-wrap:wrap;">
+        <span style="padding:8px 18px; background:#ffffff22; border-radius:8px;">🎮 Геймерам</span>
+        <span style="padding:8px 18px; background:#ffffff22; border-radius:8px;">💼 Для работы</span>
+        <span style="padding:8px 18px; background:#ffffff22; border-radius:8px;">🎧 Для стримеров</span>
+        <span style="padding:8px 18px; background:#ffffff22; border-radius:8px;">📸 Для творчества</span>
+    </div>
+</div>
+
+<h2 style="text-align:center; margin-top:60px; color:white;">
+    Что вы хотите подобрать?
+</h2>
+
+<p style="text-align:center; color:#aaa; margin-top:10px;">
+    Выберите интересующую категорию
+</p>
+
+<!-- Карточки категорий -->
+<div style="
+    display:flex;
+    gap:40px;
+    margin:40px;
+    flex-wrap:wrap;
+    justify-content:center;
+">
+
+    <!-- Комплектующие -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>🖥️ Комплектующие</h3>
+        <p>Мы соберём конфигурацию под ваш бюджет или задачи.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Игровые сборки</li>
+            <li>Рабочие станции</li>
+            <li>Подбор видеокарты и процессора</li>
+        </ul>
+    </div>
+
+    <!-- Периферия -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>⌨️ Периферия</h3>
+        <p>Подберём клавиатуру, мышь, наушники или аксессуары.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Для работы и офиса</li>
+            <li>Для геймеров</li>
+            <li>Бюджетные и премиум варианты</li>
+        </ul>
+    </div>
+
+    <!-- Аксессуары -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>🎧 Аксессуары</h3>
+        <p>Порекомендуем лучшие решения по качеству и цене.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Наушники / IEM</li>
+            <li>Коврики и подставки</li>
+            <li>Микрофоны и звуковые карты</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- Контакты -->
+<h2 style="text-align:center; margin-top:40px; color:white;">Связаться для подбора</h2>
+
+<div style="
+    background:#111;
+    border:1px solid #222;
+    padding:30px;
+    margin:40px;
+    border-radius:16px;
+    color:white;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+">
+    <p style="color:#aaa; font-size:16px;">
+        Напишите нам — ответим в течение 5–10 минут.
+    </p>
+
+    <div style="margin-top:15px;">
+        <p>📩 Email: <b>selection@hirushop.kz</b></p>
+        <p>💬 Telegram: <b>@hiru_selection</b></p>
+        <p>📱 WhatsApp: <b>+7 777 123 45 67</b></p>
+    </div>
+</div>
+
+{% endblock %}

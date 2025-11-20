@@ -1,0 +1,41 @@
+{% extends "store/base.html" %}
+{% block content %}
+
+<div style="max-width:420px; margin:80px auto; background:#1a1a1a;
+            padding:30px; border-radius:16px; color:white;
+            box-shadow:0 0 20px rgba(0,0,0,0.4);">
+
+    <h2 style="text-align:center; margin-bottom:25px;">Регистрация</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        <div style="display:flex; flex-direction:column; gap:15px;">
+
+            <input name="username" placeholder="Логин"
+                   style="padding:12px; border-radius:10px; border:none;">
+
+            <input name="email" placeholder="Email"
+                   style="padding:12px; border-radius:10px; border:none;">
+
+            <input name="password" type="password" placeholder="Пароль"
+                   style="padding:12px; border-radius:10px; border:none;">
+
+            <input name="password2" type="password" placeholder="Повторите пароль"
+                   style="padding:12px; border-radius:10px; border:none;">
+
+            <button type="submit"
+                    style="padding:12px; background:#0a84ff; border:none;
+                           color:white; border-radius:10px; cursor:pointer;">
+                Создать аккаунт
+            </button>
+
+        </div>
+    </form>
+
+    <p style="margin-top:15px; text-align:center;">
+        Уже есть аккаунт? <a href="{% url 'login' %}" style="color:#4da3ff;">Войти</a>
+    </p>
+
+</div>
+
+{% endblock %}

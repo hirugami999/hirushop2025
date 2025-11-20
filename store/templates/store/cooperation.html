@@ -1,0 +1,106 @@
+{% extends 'store/base.html' %}
+{% load static %}
+
+{% block title %}Сотрудничество — Hiru Shop{% endblock %}
+
+{% block content %}
+
+<div style="color:#888; font-size:14px; margin:20px 40px;">
+    <a href="/" style="color:#888; text-decoration:none;">Главная</a> / Сотрудничество
+</div>
+
+<!-- Большой баннер -->
+<div style="
+    background: linear-gradient(135deg, #1e63e9 0%, #3b8dff 100%);
+    margin: 0 40px;
+    padding: 50px;
+    border-radius: 20px;
+    color: white;
+">
+    <h1 style="font-size:42px; font-weight:800;">Давайте сотрудничать!</h1>
+    <p style="opacity:0.9; font-size:18px;">
+        Сотрудничество с создателями контента и разработчиками
+    </p>
+
+    <div style="margin-top:20px; display:flex; gap:10px;">
+        <span style="
+            padding:8px 18px;
+            background:#ffffff22;
+            border-radius:8px;
+            backdrop-filter: blur(4px);
+        ">🎥 Контент</span>
+
+        <span style="
+            padding:8px 18px;
+            background:#ffffff22;
+            border-radius:8px;
+            backdrop-filter: blur(4px);
+        ">💻 Разработка</span>
+
+        <span style="
+            padding:8px 18px;
+            background:#ffffff22;
+            border-radius:8px;
+            backdrop-filter: blur(4px);
+        ">🛒 Товары</span>
+    </div>
+</div>
+
+<h2 style="text-align:center; margin-top:60px; color:white;">
+    Направления сотрудничества
+</h2>
+
+<p style="text-align:center; color:#aaa; margin-top:10px;">
+    Выберите подходящий формат партнёрства
+</p>
+
+<!-- Блоки сотрудничества -->
+<div style="
+    display:flex;
+    gap:40px;
+    margin:40px;
+    flex-wrap:wrap;
+    justify-content:center;
+">
+
+    <!-- Контент -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>🎮 Контент–сотрудничество</h3>
+        <p>Обзоры, стримы, видео с нашими товарами.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Предоставляем товары для качественных обзоров</li>
+            <li>Поддерживаем создателей контента</li>
+            <li>Размещаем лучшие обзоры на нашем сайте</li>
+        </ul>
+    </div>
+
+    <!-- Размещение товара -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>📦 Размещение товара</h3>
+        <p>Хотите продавать свой товар через Hiru Shop?</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Рассматриваем качественную игровую периферию</li>
+            <li>Поможем с фотографиями и описанием</li>
+            <li>Возьмём на себя продажи и доставку</li>
+        </ul>
+    </div>
+
+</div>
+
+{% endblock %}

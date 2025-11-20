@@ -4,39 +4,72 @@
 {% block title %}Cart — Hiru Shop{% endblock %}
 
 {% block content %}
-<div style="max-width: 1000px; margin: 40px auto; padding: 20px;">
-    <h2 style="text-align:center; font-weight:700; margin-bottom:30px;">🛒 Your Cart</h2>
+<div style="max-width: 1000px; margin: 40px auto; padding: 20px; color:white;">
+
+    <h2 style="text-align:center; font-weight:700; margin-bottom:30px; color:#ffffff;">
+        🛒 Your Cart
+    </h2>
 
     {% if cart_items %}
         <div style="display:flex; flex-direction:column; gap:20px; animation:fadeIn 0.5s ease;">
             {% for item in cart_items %}
-                <div style="display:flex; align-items:center; justify-content:space-between; background:white; border-radius:12px; padding:15px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+                <div style="
+                    display:flex;
+                    align-items:center;
+                    justify-content:space-between;
+                    background:#ffffff;
+                    border-radius:12px;
+                    padding:15px;
+                    border:1px solid #1f2937;
+                    box-shadow:0 2px 6px rgba(0,0,0,0.4);
+                ">
                     <div style="display:flex; align-items:center; gap:15px;">
                         {% if item.product.image %}
-                            <img src="{{ item.product.image.url }}" alt="{{ item.product.name }}" style="width:80px; height:80px; object-fit:contain;">
+                            <img src="{{ item.product.image.url }}" alt="{{ item.product.name }}" 
+                                 style="width:80px; height:80px; object-fit:contain; border-radius:6px;">
                         {% endif %}
                         <div>
-                            <h3 style="margin:0;">{{ item.product.name }}</h3>
-                            <p style="color:gray;">{{ item.product.price }} ₸ × {{ item.quantity }}</p>
+                            <h3 style="margin:0; color:#000000;">{{ item.product.name }}</h3>
+                            <p style="color:#2a2c30;">{{ item.product.price }} ₸ × {{ item.quantity }}</p>
                         </div>
                     </div>
                     <div style="text-align:right;">
-                        <p style="font-weight:600;">{{ item.subtotal }} ₸</p>
-                        <a href="{% url 'remove_from_cart' item.product.id %}" style="color:#ff3b3b; text-decoration:none; font-weight:600;">✖ Удалить</a>
+                        <p style="font-weight:700; color:#4da3ff; font-size:18px;">{{ item.subtotal }} ₸</p>
+
+                        <a href="{% url 'remove_from_cart' item.product.id %}" 
+                           style="color:#ff5a5a; text-decoration:none; font-weight:600; font-size:14px;">
+                            ✖ Удалить
+                        </a>
                     </div>
                 </div>
             {% endfor %}
         </div>
 
         <div style="margin-top:30px; text-align:right;">
-            <h3>Total: <span style="color:#000000;">{{ total }} ₸</span></h3>
-            <button style="padding:12px 25px; background:#000000; color:white; border:none; border-radius:8px; cursor:pointer;">
+            <h3 style="color:#ffffff; font-size:22px;">
+                Total: <span style="color:#4da3ff;">{{ total }} ₸</span>
+            </h3>
+
+            <button style="
+                padding:12px 25px; 
+                background:#2563eb;
+                color:white; 
+                border:none; 
+                border-radius:8px; 
+                cursor:pointer;
+                margin-top:10px;
+                font-size:16px;
+                font-weight:600;
+                transition:0.3s;
+            " onmouseover="this.style.background='#1e40af'" onmouseout="this.style.background='#2563eb'">
                 Buy now
             </button>
         </div>
+
     {% else %}
-        <p style="text-align:center; color:rgb(0, 0, 0); font-size:18px;">
-Cart is empty 😔</p>
+        <p style="text-align:center; color:#cbd5e1; font-size:20px; font-weight:600;">
+            Cart is empty 😔
+        </p>
     {% endif %}
 </div>
 

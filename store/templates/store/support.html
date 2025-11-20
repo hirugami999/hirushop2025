@@ -1,0 +1,150 @@
+{% extends 'store/base.html' %}
+{% load static %}
+
+{% block title %}Техническая поддержка — Hiru Shop{% endblock %}
+
+{% block content %}
+
+<div style="color:#888; font-size:14px; margin:20px 40px;">
+    <a href="/" style="color:#888; text-decoration:none;">Главная</a> / Техническая поддержка
+</div>
+
+<!-- Верхний баннер -->
+<div style="
+    background: linear-gradient(135deg, #222 0%, #333 100%);
+    margin: 0 40px;
+    padding: 50px;
+    border-radius: 20px;
+    color: white;
+">
+    <h1 style="font-size:42px; font-weight:800;">Нужна помощь?</h1>
+    <p style="opacity:0.9; font-size:18px;">
+        Мы всегда готовы помочь с товарами, заказами и техническими вопросами.
+    </p>
+
+    <div style="margin-top:20px; display:flex; gap:10px;">
+        <span style="
+            padding:8px 18px;
+            background:#ffffff22;
+            border-radius:8px;
+            backdrop-filter: blur(4px);
+        ">⚙️ Поддержка</span>
+
+        <span style="
+            padding:8px 18px;
+            background:#ffffff22;
+            border-radius:8px;
+            backdrop-filter: blur(4px);
+        ">📦 Заказы</span>
+
+        <span style="
+            padding:8px 18px;
+            background:#ffffff22;
+            border-radius:8px;
+            backdrop-filter: blur(4px);
+        ">💬 Вопросы</span>
+    </div>
+</div>
+
+<h2 style="text-align:center; margin-top:60px; color:white;">
+    Как мы можем помочь?
+</h2>
+
+<p style="text-align:center; color:#aaa; margin-top:10px;">
+    Выберите подходящую категорию
+</p>
+
+<!-- Карточки -->
+<div style="
+    display:flex;
+    gap:40px;
+    margin:40px;
+    flex-wrap:wrap;
+    justify-content:center;
+">
+
+    <!-- Проблемы с товаром -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>🛠️ Проблемы с товаром</h3>
+        <p>Если ваш товар неисправен или работает неправильно — мы поможем.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Диагностика неисправностей</li>
+            <li>Гарантийное обслуживание</li>
+            <li>Обмен или возврат товара</li>
+        </ul>
+    </div>
+
+    <!-- Вопросы по заказам -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>📦 Вопросы по заказам</h3>
+        <p>Информация о доставке, оплате и статусе заказа.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Статус вашего заказа</li>
+            <li>Изменение или отмена заказа</li>
+            <li>Проблемы с оплатой или доставкой</li>
+        </ul>
+    </div>
+
+    <!-- Общие вопросы -->
+    <div style="
+        background:#111;
+        border:1px solid #222;
+        padding:25px;
+        width:420px;
+        border-radius:18px;
+        color:white;
+    ">
+        <h3>💬 Общие вопросы</h3>
+        <p>Ответы на частые вопросы и полезная информация.</p>
+
+        <ul style="color:#aaa; margin-left:20px; margin-top:15px;">
+            <li>Подбор товаров</li>
+            <li>Информация по гарантии</li>
+            <li>Советы и рекомендации</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- Контакты -->
+<h2 style="text-align:center; margin-top:40px; color:white;">Связаться с нами</h2>
+
+<div style="
+    background:#111;
+    border:1px solid #222;
+    padding:30px;
+    margin:40px;
+    border-radius:16px;
+    color:white;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+">
+    <p style="color:#aaa; font-size:16px;">
+        Мы отвечаем ежедневно с 10:00 до 22:00.
+    </p>
+
+    <div style="margin-top:15px;">
+        <p>📩 Email: <b>support@hirushop.kz</b></p>
+        <p>💬 Telegram: <b>@hiru_support</b></p>
+        <p>📱 WhatsApp: <b>+7 777 123 45 67</b></p>
+    </div>
+</div>
+
+{% endblock %}

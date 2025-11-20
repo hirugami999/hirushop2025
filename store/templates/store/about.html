@@ -1,0 +1,71 @@
+{% extends "store/base.html" %}
+{% load static %}
+
+{% block title %}О нас — Hiru Shop{% endblock %}
+
+{% block content %}
+<style>
+    .about-section {
+        max-width: 1000px;
+        margin: 50px auto;
+        padding: 40px;
+        background: #111;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        color: #d4d4d4;
+    }
+
+    .about-section h1 {
+        color: white;
+        font-size: 36px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .about-section p {
+        line-height: 1.7;
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .about-highlight {
+        padding: 20px;
+        margin-top: 30px;
+        border-left: 4px solid #4da3ff;
+        background: #1a1a1a;
+        border-radius: 8px;
+    }
+
+    .team-img {
+        width: 100%;
+        border-radius: 12px;
+        margin-top: 30px;
+        opacity: 0.9;
+    }
+</style>
+
+<div class="about-section">
+    <h1>О магазине Hiru Shop</h1>
+
+    <p>
+        Hiru Shop — это онлайн-магазин компьютерной периферии и аксессуаров,
+        созданный для тех, кто ценит качество, минимализм и стиль.
+    </p>
+
+    <p>
+        Мы тщательно отбираем товары, чтобы вы получали только лучшие устройства:
+        клавиатуры, мыши, коврики, и лучшие аксессуары для вашего сетапа.
+    </p>
+
+    <div class="about-highlight">
+        <p>
+            Наша миссия — сделать покупки максимально удобными, быстрыми
+            и приятными. Мы постоянно расширяем каталог, добавляем новые бренды
+            и следим за трендами в современном гейминге.
+        </p>
+    </div>
+
+    <img src="{% static 'store/banner.jpg' %}" class="team-img">
+</div>
+
+{% endblock %}
