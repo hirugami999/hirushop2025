@@ -1,9 +1,11 @@
 from django import forms
 from django.contrib.auth.models import User
+from .models import Profile
+
 
 class RegisterForm(forms.ModelForm):
     password = forms.CharField(widget=forms.PasswordInput)
-    password2 = forms.CharField(label="Повторите пароль", widget=forms.PasswordInput)
+    password2 = forms.CharField(widget=forms.PasswordInput, label="Повторите пароль")
 
     class Meta:
         model = User
@@ -11,10 +13,12 @@ class RegisterForm(forms.ModelForm):
 
     def clean(self):
         cleaned = super().clean()
-        p1 = cleaned.get("password")
-        p2 = cleaned.get("password2")
-
-        if p1 != p2:
+        if cleaned.get("password") != cleaned.get("password2"):
             raise forms.ValidationError("Пароли не совпадают")
-
         return cleaned
+
+
+class AvatarForm(forms.ModelForm):
+    class Meta:
+        model = Profile
+        fields = ["avatar"]

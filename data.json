@@ -1,0 +1,676 @@
+[
+{
+  "model": "store.category",
+  "pk": 1,
+  "fields": {
+    "name": "Mouses"
+  }
+},
+{
+  "model": "store.category",
+  "pk": 2,
+  "fields": {
+    "name": "Mousepads"
+  }
+},
+{
+  "model": "store.category",
+  "pk": 3,
+  "fields": {
+    "name": "Keyboards"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 1,
+  "fields": {
+    "name": "WLMOUSE Beast X Max",
+    "category": 1,
+    "price": "78000.00",
+    "description": "Magnesium Alloy Gaming Mouse",
+    "image": "products/beastXmax.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 2,
+  "fields": {
+    "name": "WLMOUSE YING75",
+    "category": 3,
+    "price": "135000.00",
+    "description": "Carbon Fiber Injection Molded Keyboard",
+    "image": "products/WLMOUSE_Ying75_Keyboard.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 3,
+  "fields": {
+    "name": "ESP TIGER PIONEER Wu Xiang | SlimFlex Base",
+    "category": 2,
+    "price": "22000.00",
+    "description": "Gaming Mousepad White",
+    "image": "products/ESPTIGER_PIONEER_WUXIANG_WATER_RESISTANCE_GAMING_MOUSEPAD_1.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 4,
+  "fields": {
+    "name": "WLMOUSE Strider",
+    "category": 1,
+    "price": "77000.00",
+    "description": "Magnesium Gaming Mouse",
+    "image": "products/striderpurple.webp"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 5,
+  "fields": {
+    "name": "ATK Blazing Sky F1",
+    "category": 1,
+    "price": "35900.00",
+    "description": "The Blazing Sky F1 series is a top-of-the-line line of professional slot machines designed for esports athletes and demanding gamers. The lineup includes three models: F1 PRO, F1 PRO MAX, and the exclusive F1 EXTREME EDITION, all united by revolutionary technologies and exceptional weight.",
+    "image": "products/86330820165662.jpg"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 6,
+  "fields": {
+    "name": "Scyrox V6",
+    "category": 1,
+    "price": "37130.00",
+    "description": "Super light weight & no hole",
+    "image": "products/V6_blue.webp"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "name": "Finalmouse ULX Prophecy",
+    "category": 1,
+    "price": "220850.00",
+    "description": "It's the embodiment of decades of uncompromising engineering excellence, designed to redefine esports hardware.\r\nWeighting just 33 grams, with 8000Hz wireless performance and 344 microseconds of input latency (444 microseconds of motion latency), the carbon composite ULX Prophecy sets new benchmarks for gaming.",
+    "image": "products/ulx.webp"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 8,
+  "fields": {
+    "name": "WLMOUSE Meow² Gaming Mouse Pad",
+    "category": 2,
+    "price": "18300.00",
+    "description": "",
+    "image": "products/Screenshot_5.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "name": "WLMOUSE Jumi Gaming Mouse Pad",
+    "category": 2,
+    "price": "18300.00",
+    "description": "",
+    "image": "products/Screenshot_4.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 10,
+  "fields": {
+    "name": "Evolast Gear Crescent Olympus Series (Ares)",
+    "category": 2,
+    "price": "22500.00",
+    "description": "Grading of the different Crescent models in the Olympus series:\r\n\r\nSpeed: Poseidon, Zeus\r\nBalanced + Speed: Aquarius\r\nControl: Hades, Ares, Poseidon V2",
+    "image": "products/Screenshot_6.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 11,
+  "fields": {
+    "name": "Wallhack SP-005 (Awakening Sora)",
+    "category": 2,
+    "price": "163000.00",
+    "description": "Three-stage CNC machining process for a smooth beveled edge\r\nGlass thickness reduced to 2.5 mm\r\nConcave, anti-slip silicone mesh base\r\nStylish, premium white carrying case",
+    "image": "products/Screenshot_7.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 12,
+  "fields": {
+    "name": "ATK x ASPAS RS6 Ultra",
+    "category": 3,
+    "price": "62750.00",
+    "description": "Co-Developed with Pro Player Aspas – Extreme Performance Series RS6 Hall Effect Keyboard",
+    "image": "products/Screenshot_8.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 13,
+  "fields": {
+    "name": "Rainy 75",
+    "category": 3,
+    "price": "67600.00",
+    "description": "The Rainy75 is a 75% mechanical keyboard that combines a compact design, advanced technology, and a stylish appearance. Whether you're a gamer, programmer, or simply a connoisseur of quality accessories, the Rainy75 is your ideal choice for gaming, work, and everyday use.",
+    "image": "products/Screenshot_9.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 14,
+  "fields": {
+    "name": "Wooting 60HE+",
+    "category": 3,
+    "price": "166580.00",
+    "description": "The Wooting 60HE+ is a 60% analog keyboard that uses Hall effect sensors to register the exact distance a key is pressed, giving users unprecedented control over their input.\r\n\r\nExperience the most reliable implementation of the Rapid Trigger feature from its original creator, giving you a real competitive edge in gaming. You decide how far the key should be pressed to activate it. Adjustment is possible for each key in 0.1 mm increments ranging from 0.1mm to 4.0 mm.",
+    "image": "products/Screenshot_10.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 15,
+  "fields": {
+    "name": "ESP TIGER PIONEER Talismans Black - Ya sheng V2",
+    "category": 2,
+    "price": "24650.00",
+    "description": "Lubricated Woven Fabric Surface\r\nCrafted with lubricated woven fabric, providing rapid activation for swift actions, precise control positioning, and stability during sudden stops. This material is enhanced by a new printing process that maintains the authentic texture without compromise.\r\n\r\n \r\nEnhanced Anti-Slip Polyurethane Rubber Base\r\nThis mousepad is equipped with a hexagon-patterned anti-slip base made from natural rubber and PU materials. It offers exceptional stability, even during intense gaming sessions, ensuring that the pad stays in place and minimizes movement.\r\n\r\n \r\nDurable, Comfortable Edge Stitching\r\nFeaturing super dense, wear-resistant stitching along the edges, the Pioneer Series Tang Dao mousepad is designed for long-lasting durability. The stitching is slightly recessed below the surface to enhance comfort, prevent fraying, and maintain its quality over time.\r\n\r\n \r\nAmple Size and Thickness\r\nWith dimensions of 480 x 400 x 4mm, this large gaming mousepad provides ample space for a variety of mouse movements. Whether you prefer speed-focused or precision gaming, it accommodates both play styles comfortably.\r\n\r\n \r\nStylish and Functional Design\r\nThe Pioneer Series Tang Dao mousepad combines aesthetics with high-performance functionality. Perfect for gamers who appreciate both style and top-notch gaming gear, it enhances your setup while improving gameplay.\r\n\r\n \r\nCompatibility and Maintenance\r\nTeflon material mouse feet are recommended for optimal performance. Please note that certain materials, such as glass or metal mouse feet, may accelerate wear and tear on the surface of the mousepad.",
+    "image": "products/esp.png"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 16,
+  "fields": {
+    "name": "ESP TIGER PIONEER | Tang Dao | Grey",
+    "category": 2,
+    "price": "24650.00",
+    "description": "PIONEER | Tang Dao is made of blended composite fabric, belonging to the balance control type. It has a fast initial start, precise adjustment, and stable control during sudden stops. The bottom material is made of our new version of purple polyurethane foam, ensuring delicate colors and a smooth surface, also an adjustment was made to the softness of the bottom material. The new version of the bottom material has a soft and stable compression and rapid rebound*.",
+    "image": "products/esp_6yP4ekq.png"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 1,
+  "fields": {
+    "product": 4,
+    "name": "Sensor",
+    "value": "PAW3950 HS."
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 2,
+  "fields": {
+    "product": 4,
+    "name": "Switches",
+    "value": "OMRON Opticals /  TTC Nihil Transparent Black Dot."
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 3,
+  "fields": {
+    "product": 4,
+    "name": "Weight",
+    "value": "42g"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 4,
+  "fields": {
+    "product": 4,
+    "name": "Encoder",
+    "value": "TTC Silver"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 5,
+  "fields": {
+    "product": 1,
+    "name": "Sensor",
+    "value": "PixArt PAW 3950HS"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 6,
+  "fields": {
+    "product": 1,
+    "name": "Switches",
+    "value": "OMRON Opticals /  TTC Nihil Transparent Black Dot"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 7,
+  "fields": {
+    "product": 1,
+    "name": "Weight",
+    "value": "42g"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 8,
+  "fields": {
+    "product": 1,
+    "name": "Encoder",
+    "value": "TTC Silver"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 9,
+  "fields": {
+    "product": 12,
+    "name": "Switches",
+    "value": "TTC RGB Magneto/Gateron Jade Gaming Max (ASPAS Custom)"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 10,
+  "fields": {
+    "product": 2,
+    "name": "Switches",
+    "value": "TTC Shadow/Gateron Nightfall"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 11,
+  "fields": {
+    "product": 3,
+    "name": "Size",
+    "value": "480mm x 400mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 12,
+  "fields": {
+    "product": 3,
+    "name": "Thickness",
+    "value": "4 mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 13,
+  "fields": {
+    "product": 3,
+    "name": "Surface",
+    "value": "NEW Rainbow Pearl Film"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 14,
+  "fields": {
+    "product": 5,
+    "name": "Sensor",
+    "value": "PAW3950 ultra"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 15,
+  "fields": {
+    "product": 5,
+    "name": "Switches",
+    "value": "Omron Optical"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 16,
+  "fields": {
+    "product": 5,
+    "name": "Weight",
+    "value": "35g"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 17,
+  "fields": {
+    "product": 5,
+    "name": "Encoder",
+    "value": "F-Switch Encoder"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 18,
+  "fields": {
+    "product": 5,
+    "name": "Polling rate",
+    "value": "8.000hz"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 19,
+  "fields": {
+    "product": 1,
+    "name": "Polling Rate",
+    "value": "125-8000Hz (Adjustable)"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 20,
+  "fields": {
+    "product": 4,
+    "name": "Polling Rate",
+    "value": "125-8000Hz (Adjustable)."
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 21,
+  "fields": {
+    "product": 6,
+    "name": "Sensor",
+    "value": "PixArt PAW 3950"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 22,
+  "fields": {
+    "product": 6,
+    "name": "Switches",
+    "value": "Omron Optical"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 23,
+  "fields": {
+    "product": 6,
+    "name": "Battery",
+    "value": "250mAh"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 24,
+  "fields": {
+    "product": 6,
+    "name": "Polling Rate",
+    "value": "8000 Hz"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 25,
+  "fields": {
+    "product": 7,
+    "name": "Sensor",
+    "value": "PixArt PAW 3395"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 26,
+  "fields": {
+    "product": 7,
+    "name": "Switches",
+    "value": "Transparent Blue Shell Pink Dot"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 27,
+  "fields": {
+    "product": 7,
+    "name": "Weight",
+    "value": "36"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 28,
+  "fields": {
+    "product": 7,
+    "name": "Encoder",
+    "value": "TTC Gold"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 29,
+  "fields": {
+    "product": 7,
+    "name": "Polling Rate",
+    "value": "8.000hz"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 30,
+  "fields": {
+    "product": 8,
+    "name": "Size",
+    "value": "490mm x 420mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 31,
+  "fields": {
+    "product": 8,
+    "name": "Thickness",
+    "value": "4 mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 32,
+  "fields": {
+    "product": 8,
+    "name": "Surface",
+    "value": "SlimFlex HR (Previously named Japanese Poron)"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 33,
+  "fields": {
+    "product": 8,
+    "name": "Type",
+    "value": "Speed"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 34,
+  "fields": {
+    "product": 9,
+    "name": "Size",
+    "value": "490mm x 420mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 35,
+  "fields": {
+    "product": 9,
+    "name": "Thickness",
+    "value": "4 mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 36,
+  "fields": {
+    "product": 9,
+    "name": "Surface",
+    "value": "SlimFlex HR (Previously named Japanese Poron)"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 37,
+  "fields": {
+    "product": 9,
+    "name": "Type",
+    "value": "Speed"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 38,
+  "fields": {
+    "product": 10,
+    "name": "Size",
+    "value": "490mm x 420mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 39,
+  "fields": {
+    "product": 10,
+    "name": "Thickness",
+    "value": "4 mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 40,
+  "fields": {
+    "product": 10,
+    "name": "Surface",
+    "value": "Soft Carbon Fiber Patterned Polyurethane"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 41,
+  "fields": {
+    "product": 10,
+    "name": "Type",
+    "value": "Smooth Surfaced Control Pad"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 42,
+  "fields": {
+    "product": 11,
+    "name": "Size",
+    "value": "490mm x 420mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 43,
+  "fields": {
+    "product": 11,
+    "name": "Thickness",
+    "value": "2.5mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 44,
+  "fields": {
+    "product": 11,
+    "name": "Surface",
+    "value": "Glass"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 45,
+  "fields": {
+    "product": 11,
+    "name": "Type",
+    "value": "Speed"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 46,
+  "fields": {
+    "product": 14,
+    "name": "Switches",
+    "value": "Gateron Lekker"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 47,
+  "fields": {
+    "product": 13,
+    "name": "Switches",
+    "value": "HMX Violet"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 48,
+  "fields": {
+    "product": 15,
+    "name": "Size",
+    "value": "480mm x 420mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 49,
+  "fields": {
+    "product": 15,
+    "name": "Thickness",
+    "value": "4 mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 50,
+  "fields": {
+    "product": 15,
+    "name": "Surface",
+    "value": "Lubricated Woven Fabric"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 51,
+  "fields": {
+    "product": 16,
+    "name": "Size",
+    "value": "480mm x 420mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 52,
+  "fields": {
+    "product": 16,
+    "name": "Thickness",
+    "value": "4 mm"
+  }
+},
+{
+  "model": "store.productspecification",
+  "pk": 53,
+  "fields": {
+    "product": 16,
+    "name": "Surface",
+    "value": "Dense flat weave"
+  }
+}
+]

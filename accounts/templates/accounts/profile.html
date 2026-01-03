@@ -1,20 +1,54 @@
 {% extends "store/base.html" %}
-{% block content %}
+{% load static %}
 
-<div style="max-width:600px; margin:60px auto; padding:30px;
-            background:#1a1a1a; color:white; border-radius:16px;
+{% block content %}
+<div style="max-width:420px;margin:80px auto;padding:30px;
+            background:#1a1a1a;color:white;border-radius:16px;
             text-align:center;">
 
-    <h2>Профиль</h2>
-    <p style="font-size:20px; margin-top:10px;">
-        Привет, {{ request.user.username }} 👋
+    <h2 style="margin-bottom:20px;">Профиль</h2>
+
+    <!-- АВАТАР -->
+    <img src="{% if user.profile.avatar %}{{ user.profile.avatar.url }}{% else %}{% static 'img/default-avatar.png' %}{% endif %}"
+         style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin-bottom:15px;">
+
+    <p style="font-size:18px;margin-bottom:20px;">
+        Привет, {{ user.username }} 👋
     </p>
 
+    <!-- ФОРМА -->
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <!-- скрытый input -->
+        <input type="file" name="avatar" id="avatarInput" hidden>
+
+        <!-- кнопки -->
+        <div style="display:flex;gap:10px;justify-content:center;margin-bottom:15px;">
+            <button type="button"
+                    onclick="document.getElementById('avatarInput').click()"
+                    style="padding:10px 18px;
+                           background:#2a2a2a;color:white;
+                           border:none;border-radius:10px;cursor:pointer;">
+                Изменить аватар
+            </button>
+
+            <button type="submit"
+                    style="padding:10px 18px;
+                           background:#0a84ff;color:white;
+                           border:none;border-radius:10px;cursor:pointer;">
+                Сохранить
+            </button>
+        </div>
+    </form>
+
     <a href="{% url 'logout' %}"
-       style="display:inline-block; margin-top:25px; padding:12px 25px;
-              background:#ff3b3b; color:white; border-radius:10px;">
+       style="display:inline-block;margin-top:10px;
+              padding:10px 22px;
+              background:#ff3b3b;color:white;
+              border-radius:10px;text-decoration:none;">
         Выйти
     </a>
-</div>
 
+</div>
 {% endblock %}

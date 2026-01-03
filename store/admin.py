@@ -1,19 +1,29 @@
 from django.contrib import admin
-from .models import Product, Category, ProductSpecification
+from .models import (
+    Category,
+    Product,
+    ProductSpecification,
+    Color,
+    News,
+    Video
+)
 
-# Встроенная таблица для добавления характеристик прямо внутри карточки товара
+
 class ProductSpecificationInline(admin.TabularInline):
     model = ProductSpecification
-    extra = 1  # Показывает одну пустую строку для добавления новой характеристики
+    extra = 1
 
-# Админка для товаров с характеристиками
+
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
-    list_display = ('name', 'category', 'price')
+    list_display = ('name', 'price', 'category')
+    list_filter = ('category',)
+    search_fields = ('name',)
     inlines = [ProductSpecificationInline]
+    filter_horizontal = ('colors',)
 
-# Категории регистрируются отдельно
+
 admin.site.register(Category)
-
-
-# Register your models here.
+admin.site.register(Color)
+admin.site.register(News)
+admin.site.register(Video)

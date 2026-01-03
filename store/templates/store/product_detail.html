@@ -1,192 +1,71 @@
 {% extends 'store/base.html' %}
-{% load static %}
 
 {% block title %}{{ product.name }} — Hiru Shop{% endblock %}
 
 {% block content %}
-<style>
-    .container {
-        max-width: 1200px;
-        margin: 60px auto;
-        display: flex;
-        gap: 60px;
-        background: white;
-        border-radius: 12px;
-        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-        padding: 40px;
-        animation: fadeIn 0.8s ease;
-    }
+<div style="max-width:1200px;margin:60px auto;display:flex;gap:60px;background:#fff;
+            border-radius:16px;padding:40px;box-shadow:0 10px 30px rgba(0,0,0,.08)">
 
-    @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(30px); }
-        to { opacity: 1; transform: translateY(0); }
-    }
-
-    .product-image {
-        flex: 1;
-        text-align: center;
-    }
-
-    .product-image img {
-        width: 100%;
-        max-width: 450px;
-        border-radius: 10px;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    }
-
-    .product-info {
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-    }
-
-    .product-info h1 {
-        font-size: 28px;
-        margin-bottom: 10px;
-        color: #222;
-    }
-
-    .product-info p {
-        color: #555;
-        line-height: 1.5;
-    }
-
-    .price {
-        font-size: 24px;
-        font-weight: 700;
-        color: #007b00;
-        margin-top: 20px;
-    }
-
-    .buttons {
-        margin-top: 30px;
-        display: flex;
-        gap: 15px;
-    }
-
-    .btn {
-        padding: 12px 25px;
-        border: none;
-        border-radius: 8px;
-        font-size: 16px;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        font-weight: 600;
-        text-decoration: none;
-    }
-
-    .btn-add {
-        background: #000;
-        color: white;
-    }
-
-    .btn-add:hover {
-        background: #333;
-    }
-
-    .btn-buy {
-        background: #007bff;
-        color: white;
-    }
-
-    .btn-buy:hover {
-        background: #005ecf;
-    }
-
-    /* 🔹 Характеристики */
-    .specs {
-        margin-top: 40px;
-        background: #f9f9f9;
-        border-radius: 10px;
-        padding: 20px 25px;
-        box-shadow: 0 3px 8px rgba(0,0,0,0.05);
-        animation: fadeIn 1s ease;
-    }
-
-    .specs h2 {
-        margin-bottom: 15px;
-        font-size: 22px;
-        color: #222;
-    }
-
-    .specs table {
-        width: 100%;
-        border-collapse: collapse;
-    }
-
-    .specs tr {
-        border-bottom: 1px solid #e0e0e0;
-        transition: background 0.2s ease;
-    }
-
-    .specs tr:hover {
-        background: #f0f8ff;
-    }
-
-    .specs td {
-        padding: 10px 0;
-    }
-
-    .specs td:first-child {
-        font-weight: 600;
-        color: #333;
-        width: 40%;
-    }
-
-    .specs td:last-child {
-        color: #555;
-    }
-
-    @media (max-width: 900px) {
-        .container {
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-        }
-    }
-</style>
-
-<div class="container">
-    <div class="product-image">
+    <!-- КАРТИНКА -->
+    <div style="flex:1;text-align:center">
         {% if product.image %}
-            <img src="{{ product.image.url }}" alt="{{ product.name }}">
+            <img src="{{ product.image.url }}" style="max-width:450px;border-radius:14px;">
         {% else %}
-            <img src="https://via.placeholder.com/400" alt="Нет изображения">
+            <img src="https://via.placeholder.com/450">
         {% endif %}
     </div>
 
-    <div class="product-info">
-        <div>
-            <h1>{{ product.name }}</h1>
-            <p>{{ product.description }}</p>
-            <div class="price">{{ product.price }} ₸</div>
+    <!-- ИНФО -->
+    <div style="flex:1">
+        <h1>{{ product.name }}</h1>
+        <p>{{ product.description }}</p>
 
-            {% if product.specifications.all %}
-            <div class="specs">
-                <h2>Характеристики</h2>
-                <table>
-                    {% for spec in product.specifications.all %}
-                    <tr>
-                        <td>{{ spec.name }}</td>
-                        <td>{{ spec.value }}</td>
-                    </tr>
-                    {% endfor %}
-                </table>
-            </div>
-            {% endif %}
+        <div style="font-size:26px;font-weight:700;color:#0a7a00;margin:20px 0">
+            {{ product.price }} ₸
         </div>
 
-        <div class="buttons">
-            <a href="{% url 'add_to_cart' product.id %}" class="btn btn-add">
-                🛒 Добавить в корзину
+        <!-- 🎨 ЦВЕТА -->
+        {% if product.colors.exists %}
+        <div style="margin:20px 0">
+            <strong>Доступные цвета:</strong>
+            <div style="display:flex;gap:10px;margin-top:10px">
+                {% for color in product.colors.all %}
+                    <div title="{{ color.name }}"
+                         style="width:30px;height:30px;border-radius:50%;
+                                background:{{ color.hex_code }};
+                                border:2px solid #000">
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- ХАРАКТЕРИСТИКИ -->
+        {% if product.specifications.exists %}
+        <div style="margin-top:30px">
+            <h3>Характеристики</h3>
+            <table>
+                {% for spec in product.specifications.all %}
+                <tr>
+                    <td><strong>{{ spec.name }}</strong></td>
+                    <td>{{ spec.value }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+        {% endif %}
+
+        <div style="margin-top:30px;display:flex;gap:15px">
+            <a href="{% url 'add_to_cart' product.id %}" style="padding:12px 25px;
+               background:#000;color:#fff;border-radius:10px;text-decoration:none">
+                🛒 В корзину
             </a>
 
-            <a href="{% url 'cart_view' %}" class="btn btn-buy">
-                💳 Купить сейчас
+            <a href="{% url 'cart_view' %}" style="padding:12px 25px;
+               background:#007bff;color:#fff;border-radius:10px;text-decoration:none">
+                💳 Купить
             </a>
         </div>
     </div>
 </div>
-
 {% endblock %}

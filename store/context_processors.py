@@ -9,4 +9,5 @@ def cart_context(request):
     """Добавляет корзину и количество товаров во все шаблоны"""
     cart = request.session.get('cart', {})
     total_items = sum(cart.values())
-    return {'cart_count': total_items}
+    return {'cart_items_count': total_items}
+

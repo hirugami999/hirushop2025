@@ -1,3 +1,4 @@
+from django.urls import path, include
 from django.urls import path
 from . import views
 
@@ -16,7 +17,7 @@ urlpatterns = [
     path('offer/', views.offer, name='offer'),
     path('privacy/', views.privacy, name='privacy'),
     path('refunds/', views.refunds, name='refunds'),
-
+    path("accounts/", include("accounts.urls")),
 
 
 
