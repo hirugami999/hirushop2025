@@ -1,0 +1,31 @@
+{% extends "store/base.html" %}
+
+{% block title %}Оплата временно недоступна{% endblock %}
+
+{% block content %}
+<div style="max-width:600px;margin:80px auto;
+            background:#1a1a1a;color:white;
+            padding:40px;border-radius:16px;
+            text-align:center">
+
+    <h1>⚠ Оплата временно недоступна</h1>
+
+    <p style="margin-top:20px;font-size:18px;opacity:0.9">
+        В данный момент оформление заказа недоступно  
+        по техническим причинам.
+    </p>
+
+    <p style="margin-top:10px;opacity:0.7">
+        Вы можете добавить товары в корзину  
+        и оформить заказ позже.
+    </p>
+
+    <a href="{% url 'cart_view' %}"
+       style="display:inline-block;margin-top:25px;
+              padding:12px 25px;
+              background:#0a84ff;color:white;
+              border-radius:10px;text-decoration:none">
+        Вернуться в корзину
+    </a>
+</div>
+{% endblock %}

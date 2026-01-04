@@ -6,7 +6,7 @@
 <div style="max-width:1200px;margin:60px auto;display:flex;gap:60px;background:#fff;
             border-radius:16px;padding:40px;box-shadow:0 10px 30px rgba(0,0,0,.08)">
 
-    <!-- КАРТИНКА -->
+    <!-- 🖼 КАРТИНКА -->
     <div style="flex:1;text-align:center">
         {% if product.image %}
             <img src="{{ product.image.url }}" style="max-width:450px;border-radius:14px;">
@@ -15,7 +15,7 @@
         {% endif %}
     </div>
 
-    <!-- ИНФО -->
+    <!-- ℹ ИНФО -->
     <div style="flex:1">
         <h1>{{ product.name }}</h1>
         <p>{{ product.description }}</p>
@@ -24,24 +24,8 @@
             {{ product.price }} ₸
         </div>
 
-        <!-- 🎨 ЦВЕТА -->
-        {% if product.colors.exists %}
-        <div style="margin:20px 0">
-            <strong>Доступные цвета:</strong>
-            <div style="display:flex;gap:10px;margin-top:10px">
-                {% for color in product.colors.all %}
-                    <div title="{{ color.name }}"
-                         style="width:30px;height:30px;border-radius:50%;
-                                background:{{ color.hex_code }};
-                                border:2px solid #000">
-                    </div>
-                {% endfor %}
-            </div>
-        </div>
-        {% endif %}
-
-        <!-- ХАРАКТЕРИСТИКИ -->
-        {% if product.specifications.exists %}
+        <!-- 📋 ХАРАКТЕРИСТИКИ -->
+        {% if product.specifications.all %}
         <div style="margin-top:30px">
             <h3>Характеристики</h3>
             <table>
@@ -55,14 +39,17 @@
         </div>
         {% endif %}
 
+        <!-- 🔘 КНОПКИ -->
         <div style="margin-top:30px;display:flex;gap:15px">
-            <a href="{% url 'add_to_cart' product.id %}" style="padding:12px 25px;
-               background:#000;color:#fff;border-radius:10px;text-decoration:none">
+            <a href="{% url 'add_to_cart' product.id %}"
+               style="padding:12px 25px;background:#000;color:#fff;
+                      border-radius:10px;text-decoration:none">
                 🛒 В корзину
             </a>
 
-            <a href="{% url 'cart_view' %}" style="padding:12px 25px;
-               background:#007bff;color:#fff;border-radius:10px;text-decoration:none">
+            <a href="{% url 'fake_checkout' %}"
+               style="padding:12px 25px;background:#007bff;color:#fff;
+                      border-radius:10px;text-decoration:none">
                 💳 Купить
             </a>
         </div>
